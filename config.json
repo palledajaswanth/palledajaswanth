@@ -1,0 +1,19 @@
+{
+ "name": "[YOUR FULL NAME]",
+ "username": "palledajaswanth",
+ "prompt": "dev",
+ "role": "[YOUR ROLE]",
+ "origin": "[CITY, COUNTRY]",
+ "education": "[YOUR EDUCATION]",
+ "focus": "[YOUR INTERESTS]",
+ "status": "Building • Learning • Shipping",
+ "languages": "[LANGUAGES]",
+ "frontend": "[FRONTEND SKILLS]",
+ "backend": "[BACKEND SKILLS]",
+ "database": "[DATABASES]",
+ "tools": "[DEV TOOLS]",
+ "other": "[OTHER SKILLS]",
+ "email": "[YOUR EMAIL]",
+ "portfolio": "[PORTFOLIO URL]",
+ "linkedin": "[LINKEDIN URL]"
+}
