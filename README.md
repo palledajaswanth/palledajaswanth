@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./assets/profile.svg" width="100%" alt="[YOUR FULL NAME] developer profile">
+  <img src="./profile.svg" width="100%" alt="[PALLEDA JASWANTH] developer profile">
 </p>
