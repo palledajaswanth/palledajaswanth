@@ -1,16 +1,19 @@
-## Hi there 👋
+```text
+jaswanth@dev ~ $ ./profile.sh --live
+────────────────────────────────────────────────────────────
+Subject        : PALLEDA JASWANTH
+Role           : Software Developer | B.Tech CSE
+Origin         : Vijayawada, India
+Education      : KL University (2023–2027)
+Status         : Building • Learning • Shipping
 
-<!--
-**palledajaswanth/palledajaswanth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Core Lang      : Java , SQL
+Frontend       : React.js, HTML, CSS
+Backend        : Node.js, Express.js, REST APIs
+Database       : MongoDB, SQL
+Cloud & Tools  : AWS, Oracle Cloud (OCI), GCP, Terraform, Git
+Certifications : AWS Cloud Practitioner
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contact        : palledajaswanth1@gmail.com
+GitHub         : [github.com/palledajaswanth](https://github.com/palledajaswanth)
+────────────────────────────────────────────────────────────
